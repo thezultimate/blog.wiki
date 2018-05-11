@@ -5,7 +5,7 @@ This is my first time attending KubeCon conference, but watching the opening key
 ![](images/kubecon2018/IMG_0404.jpg)
 > More than 4000 attendees signed up for KubeCon + CloudNativeCon Europe 2018
 
-I used the session scheduler portal provided by the conference to help me navigate which sessions I should attend and in which room. My initial planned sessions to attend can be found [here](https://kccnceu18.sched.com/dafferiantotrinugroho), and there was almost no deviation in reality (i.e. I followed my plan quite successfully).
+I used the session scheduler portal provided by the conference to help me navigate which sessions I should attend and in which rooms. My initial planned sessions to attend can be found [here](https://kccnceu18.sched.com/dafferiantotrinugroho), and there was almost no deviation in reality (i.e. I followed my plan quite successfully).
 
 Apart from learning the many (and often competing) components in Kubernetes, I was mainly interested in diving more into CI/CD pipelines and serverless frameworks. After all, Kelsey Hightower's keynote was all about serverless. And I was quite happy to see some alternatives to the old giant [Jenkins](https://jenkins.io/) for CI/CD pipelines, such as [Brigade](https://brigade.sh/), [Drone](https://drone.io/) and [InfraBox](https://infrabox.net/) (among others), and some of them are Kubernetes-native (that potentially can alleviate the pain of using Kubernetes plugin for Jenkins). They may not be as mature and battle-tested as Jenkins, but I have a feeling that in the Kubernetes world nothing is mature anyway, so it may be good to try them. On the serverless side, I found quite some number of frameworks that can be used on top of Kubernetes, such as [Kubeless](https://kubeless.io/), [OpenWhisk](https://openwhisk.apache.org/), [Fission](https://fission.io/) and [OpenFaaS](https://www.openfaas.com/) (among others).
 
@@ -26,7 +26,7 @@ In general, I am very satisfied with the experience I gained during the conferen
 ![](images/kubecon2018/IMG_0473.jpg)
 > A small change from empty array to null value can be devastating
 
-2. [The Serverless and Event-Driven Future](https://www.youtube.com/watch?v=TZPPjAv12KU&index=289&list=PLj6h78yzYM2N8GdbjmhVU65KYm_68qBmo&t=0s) by Austen Collins, Serverless. Besides all the serverless hype, I really like the cloudevents demo this talk conducted. Seriously, the guy was like firing a bunch of functions on different clouds, live, and dumped the output to Twitter, and it worked! It was amusing to see the results (Watson thought a scooter is a laser-quided bomb!).
+2. [The Serverless and Event-Driven Future](https://www.youtube.com/watch?v=TZPPjAv12KU&index=289&list=PLj6h78yzYM2N8GdbjmhVU65KYm_68qBmo&t=0s) by Austen Collins, Serverless. Besides all the serverless hype, I really like the cloudevents demo this talk conducted. Seriously, the guy was like firing a bunch of functions on different clouds, live, and dumped the output to Twitter, and it worked! It was amusing to see the results (Watson thought a scooter is a laser-guided bomb!).
 
 ![](images/kubecon2018/IMG_0578.jpg)
 > Cloudevents demo
