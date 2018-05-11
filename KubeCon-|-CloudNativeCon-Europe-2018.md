@@ -1,9 +1,9 @@
 My team at [Statoil](https://www.statoil.com/) is currently building an application development platform called STaaS (Statoil Application Development Platform As A Service) that (hopefully) will be used company-wide by developers. Please note that the platform's name will change if the company's proposal to [change its name](https://www.statoil.com/en/news/15mar2018-statoil.html) is approved. We chose [Kubernetes](https://kubernetes.io/) as our deployment platform, and my team went to [KubeCon + CloudNativeCon Europe 2018](https://events.linuxfoundation.org/kubecon-eu-2018/) in Copenhagen to learn and get more insight of what is going on in the community, plus grow our network. It is a 3-day conference, and I feel quite tired attending many interesting but sometimes brain-intensive sessions.
 
-This is my first time attending KubeCon conference, but watching the opening keynote by Dan Kohn gave me the impression that cloud native computing and Kubernetes in particular are gaining traction from cloud vendors and application developers alike. The following picture shows the increasing trend of attendance to KubeCon, where the latest event in Copenhagen attracted more than 4000 attendees.
+This is my first time attending KubeCon conference, but watching the opening keynote by Dan Kohn gave me the impression that cloud native computing and Kubernetes in particular are gaining traction from cloud vendors and application developers alike. The following picture shows the increasing trend of attendance to KubeCon, where the latest event in Copenhagen attracted more than 4300 attendees.
 
 ![](images/kubecon2018/IMG_0404.jpg)
-> More than 4000 attendees signed up for KubeCon + CloudNativeCon Europe 2018
+> More than 4300 attendees signed up for KubeCon + CloudNativeCon Europe 2018
 
 I used the session scheduler portal provided by the conference to help me navigate which sessions I should attend and in which rooms. My initial planned sessions to attend can be found [here](https://kccnceu18.sched.com/dafferiantotrinugroho), and there was almost no deviation in reality (i.e. I followed my plan quite successfully).
 
@@ -14,7 +14,7 @@ In between sessions and coffee breaks, I walked through the many booths of the s
 ![](images/kubecon2018/IMG_0498.JPG)
 > Pac-Man!
 
-I missed some of the second day keynotes as our team had a meeting with four Microsoft engineers. I was surprised that three of them used Mac and one used Ubuntu(!) running natively on his Surface Book. I think Microsoft has changed their tone a bit especially when it comes to selling their Azure offerings. As I was always sitting in the front-most row during keynotes, I realised that there was a huge crowd in the hall as I sneaked out to attend the meeting with Microsoft (I did not know how huge 4000 people sitting in one room can be until I saw it). I missed the keynote by Spotify, but then in one of the lunches I sat next to a Spotify engineer and asked many questions about their application infrastructure and how they make a product that is used by millions of users worldwide.
+I missed some of the second day keynotes as our team had a meeting with four Microsoft engineers. I was surprised that three of them used Mac and one used Ubuntu(!) running natively on his Surface Book. I think Microsoft has changed their tone a bit especially when it comes to selling their Azure offerings. As I was always sitting in the front-most row during keynotes, I realised that there was a huge crowd in the hall as I sneaked out to attend the meeting with Microsoft (I did not know how huge 4300 people sitting in one room can be until I saw it). I missed the keynote by Spotify, but then in one of the lunches I sat next to a Spotify engineer and asked many questions about their application infrastructure and how they make a product that is used by millions of users worldwide.
 
 ![](images/kubecon2018/IMG_0505.jpg)
 > The crowd watching the second day keynotes
